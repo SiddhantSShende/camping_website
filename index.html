@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOYAGE - Discover Amazing Destinations</title>
+    <meta name="description" content="Explore the world's most beautiful destinations. From jungle adventures to paradise beaches, start your journey with VOYAGE.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">VOYAGE</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">HOME</a></li>
+                <li><a href="#discover" class="nav-link">DISCOVER</a></li>
+                <li><a href="#explore" class="nav-link">EXPLORE</a></li>
+                <li><a href="#journal" class="nav-link">JOURNAL</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="contact-btn" id="contact-btn">
+                    contact us
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="background-overlay"></div>
+            <img src="jungle-bg.jpg" alt="Jungle landscape" class="bg-image" id="bg-image">
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Welcome to<br>
+                    the jungle
+                </h1>
+                <p class="hero-location">La Merced, Peru</p>
+                <button class="book-now-btn" id="book-now-btn">Book It Now</button>
+            </div>
+            
+            <!-- Destination Cards -->
+            <div class="destination-cards">
+                <div class="card" data-destination="lake-atitlan">
+                    <img src="lake-atitlan.jpg" alt="Lake Atitlan" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Lake Atitlan</h3>
+                        <p class="card-subtitle">Guatemala</p>
+                    </div>
+                </div>
+                
+                <div class="card" data-destination="maldives">
+                    <img src="paradise-maldives.jpg" alt="Paradise Maldives" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Paradise Maldives</h3>
+                        <p class="card-subtitle">Indian Ocean</p>
+                    </div>
+                </div>
+                
+                <div class="card" data-destination="sunset">
+                    <img src="sunset-dest.jpg" alt="Sunset Destination" class="card-image">
+                    <div class="card-content">
+                        <h3 class="card-title">Sunset</h3>
+                        <p class="card-subtitle">Paradise</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pagination -->
+        <div class="pagination">
+            <span class="page-current">04</span>
+            <span class="page-divider">/</span>
+            <span class="page-total">06</span>
+        </div>
+        
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <button class="bottom-nav-item active">THE BEST</button>
+            <button class="bottom-nav-item">PLACES</button>
+            <button class="bottom-nav-item">DISCOVER</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="discover">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Discover Your Next Adventure</h2>
+                <p class="section-subtitle">We curate unforgettable travel experiences to the world's most breathtaking destinations</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">🌍</div>
+                    <h3>Global Destinations</h3>
+                    <p>Explore over 100+ handpicked destinations across 6 continents, from tropical paradises to mountain retreats.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">✨</div>
+                    <h3>Premium Experience</h3>
+                    <p>Luxury accommodations, exclusive tours, and personalized itineraries crafted just for you.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎯</div>
+                    <h3>Expert Guidance</h3>
+                    <p>24/7 support from our travel experts who know every destination inside and out.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations Section -->
+    <section class="featured-section" id="explore">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Destinations</h2>
+                <p class="section-subtitle">Handpicked locations that will take your breath away</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card large">
+                    <img src="jungle-bg.jpg" alt="Tropical Paradise" class="featured-image">
+                    <div class="featured-overlay">
+                        <h3>Tropical Escapes</h3>
+                        <p>Discover hidden gems in lush rainforests</p>
+                        <button class="explore-more-btn">Explore More</button>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="lake-atitlan.jpg" alt="Mountain Lakes" class="featured-image">
+                    <div class="featured-overlay">
+                        <h3>Mountain Lakes</h3>
+                        <p>Serene waters surrounded by peaks</p>
+                        <button class="explore-more-btn">Explore More</button>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="paradise-maldives.jpg" alt="Island Paradise" class="featured-image">
+                    <div class="featured-overlay">
+                        <h3>Island Paradise</h3>
+                        <p>Crystal clear waters await</p>
+                        <button class="explore-more-btn">Explore More</button>
+                    </div>
+                </div>
+                <div class="featured-card">
+                    <img src="sunset-dest.jpg" alt="Sunset Views" class="featured-image">
+                    <div class="featured-overlay">
+                        <h3>Sunset Views</h3>
+                        <p>Magical moments at golden hour</p>
+                        <button class="explore-more-btn">Explore More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Everything you need for the perfect journey</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Flight Booking</h3>
+                    <p>Best deals on international and domestic flights with flexible cancellation options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Handpicked accommodations from budget-friendly to luxury resorts worldwide.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🗺️</div>
+                    <h3>Custom Itineraries</h3>
+                    <p>Personalized travel plans designed around your interests and preferences.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Photo Tours</h3>
+                    <p>Capture stunning moments with professional photography guides.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Culinary Experiences</h3>
+                    <p>Taste authentic local cuisine with our food and wine tours.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎒</div>
+                    <h3>Adventure Activities</h3>
+                    <p>Thrilling experiences from hiking to water sports and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="journal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Traveler Stories</h2>
+                <p class="section-subtitle">Hear from our happy adventurers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"An absolutely incredible experience! The team at VOYAGE made our honeymoon unforgettable. Every detail was perfect."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah & Michael</strong>
+                        <span>Maldives Adventure</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Professional, responsive, and truly passionate about travel. They found us hidden gems we never would have discovered on our own."</p>
+                    <div class="testimonial-author">
+                        <strong>James Rodriguez</strong>
+                        <span>Peru Expedition</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best travel agency I've ever worked with. The custom itinerary was perfect for our family, and the support was outstanding."</p>
+                    <div class="testimonial-author">
+                        <strong>Emily Chen</strong>
+                        <span>Guatemala Family Trip</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Your Journey?</h2>
+                <p class="cta-text">Let us help you create memories that will last a lifetime</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary" id="cta-book-btn">Book Your Trip</button>
+                    <button class="cta-btn secondary" id="cta-contact-btn">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">VOYAGE</h3>
+                    <p>Your gateway to extraordinary adventures around the world.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📌</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#discover">About Us</a></li>
+                        <li><a href="#explore">Destinations</a></li>
+                        <li><a href="#journal">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Flight Booking</a></li>
+                        <li><a href="#">Hotel Reservations</a></li>
+                        <li><a href="#">Custom Tours</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>📧 siddhantsshende@gmail.com</li>
+                        <li>📱 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Street, Adventure City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VOYAGE. All rights reserved. | Designed with ❤️ for travelers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
